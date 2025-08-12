@@ -1,0 +1,14 @@
+[
+    {
+        "title": "Judul Postingan dari JSON Pertama",
+        "body": "Ini adalah konten pertama yang berasal dari file JSON. Sangat mudah untuk dikelola."
+    },
+    {
+        "title": "Mengenal Laravel Seeder",
+        "body": "Seeder adalah cara yang ampuh untuk mengisi database dengan data awal atau data dummy."
+    },
+    {
+        "title": "Tips & Trik VS Code",
+        "body": "Beberapa ekstensi bisa sangat membantu mempercepat pekerjaan development Anda."
+    }
+]
